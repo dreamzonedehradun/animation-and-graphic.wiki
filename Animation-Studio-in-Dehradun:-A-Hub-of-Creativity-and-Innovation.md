@@ -1,3 +1,5 @@
+
+![Animation ](https://github.com/user-attachments/assets/3572d560-af3c-4db2-b7aa-613646798ac5)
 Dehradun, the capital city of Uttarakhand, is fast becoming a significant player in India's [animation industry](https://craftedu.in/animation-and-graphic-design-in-dehradun/). With a blend of creativity, technology, and skilled professionals, animation studios in Dehradun are making a mark in the world of digital arts. Whether you're an aspiring animator or a business looking for top-notch animation services, Dehradun offers a range of studios that cater to diverse needs.
 The Growth of Animation Studios in Dehradun
 The [animation industry in Dehradun](https://craftedu.in/animation-and-graphic-design-in-dehradun/) has seen remarkable growth over the past few years. With advancements in technology and increased demand for digital content, more and more animation studios are setting up shop in the city. These studios are not only providing employment opportunities for local talent but are also attracting projects from across the country and even internationally.
